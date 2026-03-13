@@ -1,0 +1,121 @@
+{
+  "projectType": "infrastructure",
+  "projectName": "Alfresco Ubuntu Installer",
+  "projectDescription": "Automated installation scripts for deploying Alfresco Content Services Community Edition on Ubuntu using ZIP distribution files.",
+  "theme": "aspen",
+  "primaryColor": "#242b59",
+  "lightColor": "#8c94ac",
+  "darkColor": "#c8c6d3",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "prerequisites"
+            ]
+          },
+          {
+            "group": "Installation",
+            "pages": [
+              "installation/configuration",
+              "installation/installation-steps",
+              "installation/version-profiles",
+              "installation/verify"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/components",
+              "architecture/deployment-options",
+              "architecture/multi-machine"
+            ]
+          },
+          {
+            "group": "Operations",
+            "pages": [
+              "operations/service-management",
+              "operations/memory-management",
+              "operations/backup-restore",
+              "operations/addons"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/environment",
+              "configuration/security",
+              "configuration/network-ports"
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "pages": [
+              "troubleshooting/common-issues",
+              "troubleshooting/logs"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Script Reference",
+        "groups": [
+          {
+            "group": "Scripts",
+            "pages": [
+              "scripts/00-generate-config",
+              "scripts/01-install-postgres",
+              "scripts/02-install-java",
+              "scripts/03-install-tomcat",
+              "scripts/04-install-activemq",
+              "scripts/05-download-resources",
+              "scripts/06-install-alfresco",
+              "scripts/07-install-solr",
+              "scripts/08-install-transform",
+              "scripts/09-build-aca",
+              "scripts/10-install-nginx",
+              "scripts/11-start-services",
+              "scripts/12-stop-services",
+              "scripts/13-backup",
+              "scripts/14-restore",
+              "scripts/15-install-addons"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Automated installation of all Alfresco components",
+    "Multi-version support (7.4, 23.x, 25.x)",
+    "Automatic memory management based on system resources",
+    "Backup and restore capabilities",
+    "Multi-machine deployment support",
+    "Add-on installation system",
+    "Service lifecycle management"
+  ],
+  "publicApiSurface": [
+    "scripts/00-generate-config.sh - Generate secure configuration",
+    "scripts/01-install_postgres.sh - Install PostgreSQL database",
+    "scripts/02-install_java.sh - Install Java JDK",
+    "scripts/03-install_tomcat.sh - Install Apache Tomcat",
+    "scripts/04-install_activemq.sh - Install Apache ActiveMQ",
+    "scripts/05-download_alfresco_resources.sh - Download Alfresco artifacts",
+    "scripts/06-install_alfresco.sh - Install Alfresco Repository and Share",
+    "scripts/07-install_solr.sh - Install Alfresco Search Services",
+    "scripts/08-install_transform.sh - Install Transform Service",
+    "scripts/09-build_aca.sh - Build Alfresco Content App",
+    "scripts/10-install_nginx.sh - Install Nginx reverse proxy",
+    "scripts/11-start_services.sh - Start all services",
+    "scripts/12-stop_services.sh - Stop all services",
+    "scripts/13-backup.sh - Backup Alfresco data",
+    "scripts/14-restore.sh - Restore from backup",
+    "scripts/15-install_addons.sh - Install add-ons (AMPs/JARs)"
+  ]
+}
